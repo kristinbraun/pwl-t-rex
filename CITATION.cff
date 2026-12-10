@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: >-
+  If you use PWL-T-Rex in your research, please cite the
+  article listed under preferred-citation. To cite a specific
+  version of the software, use the metadata below.
+type: software
+title: "PWL-T-Rex: Piecewise Linear Reformulation Tool for Relaxations"
+abstract: >-
+  PWL-T-Rex implements and compares different mixed-integer
+  programming (MIP) representations of piecewise linear
+  functions for reformulating and relaxing mixed-integer
+  nonlinear programs (MINLPs). Supported formulations are the
+  disaggregated and aggregated convex combination models and
+  their logarithmic variants, the incremental method, the
+  multiple choice model, and the binary and integer zig-zag
+  models.
+authors:
+  - family-names: Braun
+    given-names: Kristin
+    orcid: "https://orcid.org/0000-0002-3457-1755"
+    affiliation: Fraunhofer Institute for Integrated Circuits IIS
+repository-code: "https://github.com/kristinbraun/pwl-t-rex"
+license: MIT
+keywords:
+  - mixed-integer nonlinear programming
+  - MINLP
+  - piecewise linear approximation
+  - piecewise linear relaxation
+  - mixed-integer programming
+  - MIP formulations
+  - optimization
+preferred-citation:
+  type: article
+  title: >-
+    Benchmarking Piecewise Linear Reformulations for MINLPs:
+    A Computational Study Based on the Open-Source Framework
+    PWL-T-Rex
+  authors:
+    - family-names: Braun
+      given-names: Kristin
+      orcid: "https://orcid.org/0000-0002-3457-1755"
+    - family-names: Burlacu
+      given-names: Robert
+  journal: Optimization Online
+  year: 2025
+  url: "https://optimization-online.org/2023/09/a-computational-study-for-piecewise-linear-relaxations-of-mixed-integer-nonlinear-programs/"
