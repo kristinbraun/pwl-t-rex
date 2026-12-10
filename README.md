@@ -1,6 +1,8 @@
 # PWL-T-Rex
 ## Piecewise Linear Reformulation Tool for Relaxations
 
+[![DOI](https://zenodo.org/badge/github/954281245.svg)](https://doi.org/10.5281/zenodo.25047179)
+
 ```text                                                                        
                        @@   @@                                            
                     @           @                                         
@@ -192,4 +194,6 @@ BibTeX:
     url={https://optimization-online.org/2023/09/a-computational-study-for-piecewise-linear-relaxations-of-mixed-integer-nonlinear-programs/}
 }
 ```
+
+To cite the software itself, use the Zenodo DOI [10.5281/zenodo.25047179](https://doi.org/10.5281/zenodo.25047179). It always resolves to the latest archived version; each release also has its own version DOI on Zenodo.
 

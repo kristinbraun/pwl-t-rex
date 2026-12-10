@@ -19,6 +19,7 @@ authors:
     given-names: Kristin
     orcid: "https://orcid.org/0000-0002-3457-1755"
     affiliation: Fraunhofer Institute for Integrated Circuits IIS
+doi: 10.5281/zenodo.25047179
 repository-code: "https://github.com/kristinbraun/pwl-t-rex"
 license: MIT
 keywords:
